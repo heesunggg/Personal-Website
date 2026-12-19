@@ -11,7 +11,28 @@ const portfolioData = {
   profileImage: `${BASE_URL}/images/linkedinpfp.jpg`,
 
   experiences: [
-    // 1st: Simplehuman
+    // 1st: Amazon Robotics
+    {
+      id: 10,
+      slug: "amazon-robotics",
+      title: "Hardware Development Engineering Intern (Co-op)",
+      company: "Amazon Robotics (Amazon Fulfillment Technologies & Robotics)",
+      date: "Jan - July 2027",
+      thumbnailImage: `${BASE_URL}/images/amazonrobotics-logo.jpg`,
+      detailImage: `${BASE_URL}/images/amazonrobotics-logo.jpg`,
+      shortDesc: "Upcoming hardware development co-op — work in progress",
+      tags: ["Co-op", "Hardware Development", "Robotics"],
+      sections: [
+        {
+          heading: "Overview",
+          content: {
+            text: "This co-op hasn't started yet. I'll be joining Amazon Robotics (Amazon Fulfillment Technologies & Robotics) as a Hardware Development Engineering Intern from January through July 2027.",
+            layout: "text-left",
+          },
+        },
+      ],
+    },
+    // 2nd: Simplehuman
     {
       id: 1,
       slug: "simplehuman",
@@ -47,7 +68,101 @@ const portfolioData = {
         }
       ]
     },
-    // 2nd: MIT / Olin Aerial Farm Monitoring Research (Summer 2026)
+    // 3rd: Owl Vision
+    {
+    id: 7,
+    slug: "owl-vision",
+    title: "Mechanical Engineering Intern",
+    company: "Owl Vision",
+    date: "2026",
+    thumbnailImage: `${BASE_URL}/images/owlvisionlogo.jpg`,
+    detailImage: `${BASE_URL}/images/owlvisiondetailedimage.webp`,
+    shortDesc: "Bee health monitoring R&D — handheld hive scanning device (no longer active)",
+    tags: ["Mechanical Design", "CAD", "Prototyping", "Human-Centered Design", "R&D", "Stakeholder Interviews", "Leadership"],
+    sections: [
+        {
+        heading: "Overview",
+        content: {
+            text: "Owl Vision builds AI-powered pest monitoring systems that give farmers real-time insect data to protect crops and cut pesticide use. I joined a five-person intern team to design and prototype a handheld hive-scanning device for sideliner beekeepers. We started with a blank slate with no defined product, and worked through user research, stakeholder interviews, and rapid iteration to reach a working MVP by the end of the semester.",
+            layout: "text-left"
+        }
+        },
+        {
+        heading: "Target User & Problem",
+        content: {
+            text: "We focused on sideliner beekeepers : operators with enough hives to care about monitoring tools but who still do inspections by hand. The core problem was straightforward: beekeepers do not want to lose their bees, and most health issues go undetected between inspections. There was no easy way to get a quick read on what was happening inside a hive without fully opening it.",
+            layout: "text-left"
+        }
+        },
+        {
+        heading: "Product Requirements",
+        content: {
+            textBlocks: [
+            {
+                text: "Through interviews and design reviews, we landed on these core functions for the device:",
+                bullets: [
+                "Monitor nectar flow and bee behavior",
+                "Monitor temperature and humidity inside the hive",
+                "Detect pests if visible, including Varroa mites",
+                "Detect queen bee presence and swarming behavior",
+                ]
+            },
+            {
+                text: "Those functions drove a clear set of design constraints:",
+                bullets: [
+                "Handheld and portable - needs to fit into tight spaces between frames",
+                "Lightweight and ergonomic - usable with one gloved hand",
+                "Camera for vision-based detection",
+                "Temperature and humidity sensor as a secondary health indicator",
+                "Battery-powered with app integration for readouts",
+                "Non-invasive - frames are lifted to scan, not disturbed",
+                ]
+            }
+            ]
+        }
+        },
+        {
+        heading: "Final Concept & Prototype",
+        content: {
+            image: `${BASE_URL}/images/Beeprojectslide.png`,
+            imagePosition: "right",
+            imageSize: "medium",
+            layout: "side-by-side",
+            textBlocks: [
+            {
+                text: "The MVP had two core mechanisms. The camera mechanism let the user lift a frame, line up the device, and press a button to capture and analyze imagery. The temperature and humidity sensor used a telescoping drop-down that positioned between two middle frames and extended halfway into the hive with one button press, then retracted cleanly.",
+            },
+            {
+                text: "The overall form prioritized compactness, ease of movement, and simplicity. The device needed to work in the field with gloves on and no extra tools.",
+            },
+            ]
+        }
+        },
+        {
+        heading: "Status",
+        content: {
+            text: "I'm no longer working on this project — my involvement wrapped up after we reached the MVP described above. The write-up here reflects where things stood when I stepped away.",
+            layout: "text-left"
+        }
+        },
+        {
+        heading: "My Role",
+        content: {
+            bullets: [
+            "Led a team of 5 through concept development and MVP build",
+            "Used structured design frameworks to guide prototyping decisions",
+            "Ran stakeholder interviews with beekeepers and outside experts to shape requirements",
+            "Designed the mechanical prototype for image and sensor data collection inside active hives",
+            "Coordinated testing and wrote up findings and next-step recommendations",
+            ]
+        }
+        },
+    ],
+    },
+  ],
+
+  research: [
+    // 1st: MIT / Olin Aerial Farm Monitoring Research (Summer 2026)
     {
       id: 8,
       slug: "aerial-farm-research",
@@ -151,7 +266,7 @@ const portfolioData = {
         }
       ]
     },
-    // 3rd: Pacifier Shield FEA Research
+    // 2nd: Pacifier Shield FEA Research
     {
       id: 9,
       slug: "pacifier-fea",
@@ -226,7 +341,10 @@ const portfolioData = {
         }
       ]
     },
-    // 4th: Robolabs / Phoenix Farming
+  ],
+
+  projectTeams: [
+    // 1st: Robolabs / Phoenix Farming
     {
     id: 3,
     slug: "phoenix-farming",
@@ -319,98 +437,7 @@ const portfolioData = {
         },
     ],
     },
-    // 5th: Owl Vision
-    {
-    id: 7,
-    slug: "owl-vision",
-    title: "Mechanical Engineering Intern",
-    company: "Owl Vision",
-    date: "2026 - Current",
-    thumbnailImage: `${BASE_URL}/images/owlvisionlogo.jpg`,
-    detailImage: `${BASE_URL}/images/owlvisiondetailedimage.webp`,
-    shortDesc: "Bee health monitoring R&D — handheld hive scanning device",
-    tags: ["Mechanical Design", "CAD", "Prototyping", "Human-Centered Design", "R&D", "Stakeholder Interviews", "Leadership"],
-    sections: [
-        {
-        heading: "Overview",
-        content: {
-            text: "Owl Vision builds AI-powered pest monitoring systems that give farmers real-time insect data to protect crops and cut pesticide use. I joined a five-person intern team to design and prototype a handheld hive-scanning device for sideliner beekeepers. We started with a blank slate with no defined product, and worked through user research, stakeholder interviews, and rapid iteration to reach a working MVP by the end of the semester.",
-            layout: "text-left"
-        }
-        },
-        {
-        heading: "Target User & Problem",
-        content: {
-            text: "We focused on sideliner beekeepers : operators with enough hives to care about monitoring tools but who still do inspections by hand. The core problem was straightforward: beekeepers do not want to lose their bees, and most health issues go undetected between inspections. There was no easy way to get a quick read on what was happening inside a hive without fully opening it.",
-            layout: "text-left"
-        }
-        },
-        {
-        heading: "Product Requirements",
-        content: {
-            textBlocks: [
-            {
-                text: "Through interviews and design reviews, we landed on these core functions for the device:",
-                bullets: [
-                "Monitor nectar flow and bee behavior",
-                "Monitor temperature and humidity inside the hive",
-                "Detect pests if visible, including Varroa mites",
-                "Detect queen bee presence and swarming behavior",
-                ]
-            },
-            {
-                text: "Those functions drove a clear set of design constraints:",
-                bullets: [
-                "Handheld and portable - needs to fit into tight spaces between frames",
-                "Lightweight and ergonomic - usable with one gloved hand",
-                "Camera for vision-based detection",
-                "Temperature and humidity sensor as a secondary health indicator",
-                "Battery-powered with app integration for readouts",
-                "Non-invasive - frames are lifted to scan, not disturbed",
-                ]
-            }
-            ]
-        }
-        },
-        {
-        heading: "Final Concept & Prototype",
-        content: {
-            image: `${BASE_URL}/images/Beeprojectslide.png`,
-            imagePosition: "right",
-            imageSize: "medium",
-            layout: "side-by-side",
-            textBlocks: [
-            {
-                text: "The MVP had two core mechanisms. The camera mechanism let the user lift a frame, line up the device, and press a button to capture and analyze imagery. The temperature and humidity sensor used a telescoping drop-down that positioned between two middle frames and extended halfway into the hive with one button press, then retracted cleanly.",
-            },
-            {
-                text: "The overall form prioritized compactness, ease of movement, and simplicity. The device needed to work in the field with gloves on and no extra tools.",
-            },
-            ]
-        }
-        },
-        {
-        heading: "What's Next",
-        content: {
-            text: "This project is continuing next semester. The plan is to take the current proof-of-concept and develop it into a full 3D-printed physical prototype, moving from rough form to something testable in real hive conditions. More updates to come.",
-            layout: "text-left"
-        }
-        },
-        {
-        heading: "My Role",
-        content: {
-            bullets: [
-            "Led a team of 5 through concept development and MVP build",
-            "Used structured design frameworks to guide prototyping decisions",
-            "Ran stakeholder interviews with beekeepers and outside experts to shape requirements",
-            "Designed the mechanical prototype for image and sensor data collection inside active hives",
-            "Coordinated testing and wrote up findings and next-step recommendations",
-            ]
-        }
-        },
-    ],
-    },
-    // 6th: Baja SAE
+    // 2nd: Baja SAE
     {
       id: 2,
       slug: "baja-sae",
@@ -420,7 +447,7 @@ const portfolioData = {
       thumbnailImage: `${BASE_URL}/images/transparentbajalogo.png`,
       detailImage: `${BASE_URL}/images/Baja_Team_Photo_2025.jpg`,
       shortDesc: "Drivetrain design- Rear Spool",
-      tags: ["Solidworks", "Manual Lathe", "Team Collaboration", "Manual Mill", "Analysis", "Research"],
+      tags: ["Solidworks", "MATLAB", "PDM", "Team Collaboration", "Analysis", "Research"],
       sections: [
         {
           heading: "Overview",
@@ -451,7 +478,7 @@ const portfolioData = {
             imageSize: "large",
             textBlocks: [
               {
-                text: "I led the design of the rear spool for Olin Baja SAE, collaborating with another team member to ensure integration with the gearbox and drivetrain. The rear spool transfers power to the front spool and rear wheels, and it is currently being fabricated for the 2026 summer competition. I designed the system in SolidWorks, considering components such as the spool, brake rotor, splines, sprockets, and bearing mounts. I selected materials with input from mentors and peers, and used MATLAB to calculate strains on bolts to ensure the brake rotor would operate safely without shearing. I managed the PDM workflow, chose components, and am currently manufacturing the parts using the lathe and mill, performing most of the fabrication personally. The manufacturing process is ongoing.",
+                text: "I led the design of the rear spool for Olin Baja SAE, collaborating with another team member to ensure integration with the gearbox and drivetrain. The rear spool transfers power to the front spool and rear wheels, and the design is being fabricated by the team for the 2026 summer competition. I designed the system in SolidWorks, considering components such as the spool, brake rotor, splines, sprockets, and bearing mounts. I selected materials with input from mentors and peers, and used MATLAB to calculate strains on bolts to ensure the brake rotor would operate safely without shearing. I managed the PDM workflow and chose components, handing the design off to the team for manufacturing.",
               },
             ]
           },
@@ -462,7 +489,7 @@ const portfolioData = {
         },
       ]
     },
-    // 7th: FRC Captain 2024
+    // 3rd: FRC Captain 2024
     {
       id: 4,
       slug: "frc-687-2024",
@@ -565,7 +592,7 @@ const portfolioData = {
         }
       ]
     },
-    // 8th: FRC Design Lead 2023
+    // 4th: FRC Design Lead 2023
     {
       id: 6,
       slug: "frc-687-2023",
@@ -657,6 +684,291 @@ const portfolioData = {
 
   projects: [
     {
+      id: 6,
+      slug: "soldering-hand",
+      title: "The Hand: a Wearable Soldering Glove",
+      thumbnailImage: `${BASE_URL}/images/thehand-main-banner.jpg`,
+      detailImage: `${BASE_URL}/images/thehand-main-banner.jpg`,
+      date: "Fall 2026",
+      shortDesc: "Mechanical Design: a wearable glove that feeds solder to the iron tip at the press of a button.",
+      tags: ["Mechanical Design", "CAD", "Requirements & Verification", "Rapid Prototyping", "Benchtop Testing", "Sheet Metal", "Bill of Materials", "Team Leadership"],
+      sections: [
+        {
+          heading: "Overview",
+          content: {
+            layout: "text-left",
+            textBlocks: [
+              {
+                text: "The Hand is a wearable soldering glove that feeds solder to the tip of your soldering iron at the press of a button, so you never need a third hand to hold the solder. It was our team's final project for Mechanical Design at Olin College of Engineering, built over five design phases and shown on a runway at the end of the semester.",
+              },
+              {
+                text: "**Team:** me and three teammates",
+              },
+              {
+                text: "**My role:** I led the motorized solder feeder. I wrote its requirements and bill of materials, did all of its CAD, built and tested the first prototype with a teammate, redesigned the spool so it can be changed by hand, and worked on assembling the full system onto the glove.",
+              },
+              {
+                text: "**The finished glove has:**",
+                bullets: [
+                  "A motorized solder feeder on the back of the hand: an N20 gear motor spins a grippy wheel that pushes solder against an idler bearing",
+                  "A gooseneck solder guide that carries the solder to the iron tip and bends to fit each user",
+                  "A momentary push button, placed by each user with Velcro, that turns the feeder on",
+                  "A desoldering braid spool with a built-in cutting edge",
+                  "Tool-free twist-off caps on both spools",
+                  "Bent aluminum housings, attached to a light work glove",
+                ],
+              },
+            ],
+          },
+        },
+        {
+          heading: "At a Glance",
+          content: {
+            table: {
+              headers: ["Phase", "What the team did", "What I did"],
+              rows: [
+                ["2. System architecture", "Split the glove into seven modules, compared alternatives for each, set preliminary targets and sized the feeder motor", "Contributed ideas for how the system would work (I was in Yakima, Washington, and missed the review itself), especially the N20 motorized solder feeder, and helped set module targets"],
+                ["3. Detailed design", "Wrote requirements, BOMs and CAD for every module; built benchtop models of the feeder, braid and glove; dropped the flux applicator", "Made the solder feeder and actuation decisions; wrote all feeder and actuation requirements and BOMs; did all feeder CAD; built and tested the first 3D-printed feeder prototype with a teammate"],
+                ["4a. Refinement", "Merged the snipper into the braid module as a cutter; tested metal bending; ran the button study", "Redesigned the feeder CAD for fast, tool-free spool changes; wrote the spool requirements; helped with the button placement analysis"],
+                ["4b. Full-system build", "Bent the final aluminum housings, added the gooseneck guide and the new braid cutter", "Assembled the whole system, from the metal housing to the spools; helped attach it to the glove so the solder would not buckle"],
+                ["5. Final build and runway", "Finished the glove and showed it on the runway", "Did finishing touches, made sure the system ran reliably, and helped set up the runway"],
+              ],
+            },
+          },
+        },
+        {
+          heading: "Phase 2: System Architecture",
+          content: {
+            layout: "text-left",
+            text: "The glove was split into seven modules with defined mechanical interfaces, so each could be designed and tested on its own.",
+            table: {
+              headers: ["Module", "Phase 2 concept", "What happened to it"],
+              rows: [
+                ["Motorized solder feeder", "N20 motor drives a knurled wheel against an idler", "Built; became the core of the glove"],
+                ["Desoldering braid", "Reel on the back of the hand", "Built, with a cutting edge added in Phase 4"],
+                ["Wire stripper / snipper", "Thumb-and-forefinger jaws", "Prototyped in Phase 3, then merged into the braid module as a cutter"],
+                ["Manual flux applicator", "Finger-mounted squeeze bottle", "Dropped in Phase 3 as not core; left as a stretch goal"],
+                ["Glove + module mounting", "Rigid plate on the back of the hand", "Built as bent aluminum housings on a work glove"],
+                ["Cleaning brush", "Clip-on holder", "Not carried past Phase 2"],
+                ["Extruder actuation", "Armpit pedal on a harness", "Changed to a finger button, then a movable Velcro-mounted button"],
+              ],
+            },
+          },
+        },
+        {
+          subheading: "What the Team Did",
+          content: {
+            layout: "text-left",
+            text: "For each module we compared two or three alternatives and picked a leading direction. For the solder feeder we compared compressive wheel rollers, a spring-pinched extruder and a textured non-slip wheel. We set preliminary targets and verification tests for every module, such as accepting 1.0 and 1.2 mm solder, feeding 10 \u00b1 1 mm, and releasing the glove in under 5 seconds. The team also did a back-of-the-envelope motor sizing: a 0.5 N feed resistance on a 4 mm drive radius needs 0.002 N\u00b7m, or 0.006 N\u00b7m with a 3x safety factor, so motor strength was not the limit and the smallest motor could be used.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-03-early-glove-mockup.png`, caption: "Early cardboard and tape mockup of the solder glove" },
+              { src: `${BASE_URL}/images/thehand-04-seven-modules.png`, caption: "The seven modules and their mechanical interfaces" },
+              { src: `${BASE_URL}/images/thehand-05-actuation-alternatives.png`, caption: "Extruder actuation alternatives: armpit pedal and finger pulley" },
+              { src: `${BASE_URL}/images/thehand-06-team-motor-sizing.png`, caption: "Team back-of-the-envelope motor sizing" },
+            ],
+          },
+        },
+        {
+          subheading: "What I Did",
+          content: {
+            layout: "text-left",
+            text: "I was in Yakima, Washington, during this phase, so I wasn't at the Phase 2 design review. I still contributed many of the ideas for how the system would work, especially how the motorized solder feeder would use N20 gear motors: a small motor turning a grippy wheel that presses the solder against an idler, compact enough to sit on the back of a hand. I also helped come up with targets for the different modules.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-07-solder-feed-alternatives.png`, caption: "Solder-feed alternatives; the compact motor wheel and idler became the N20 feeder" },
+            ],
+          },
+        },
+        {
+          heading: "Phase 3: Detailed Design and First Prototypes",
+          content: {
+            layout: "text-left",
+            text: "In Phase 3 every module got formal requirements, a bill of materials, CAD and a benchtop model, and the first feeder prototype pushed real solder.",
+          },
+        },
+        {
+          subheading: "What the Team Did",
+          content: {
+            layout: "text-left",
+            text: "The team locked in decisions after Phase 2 feedback: the solder spool would mount on the back of the feeder plate, the braid spool would sit horizontally, and the feeder button would go under the pinky finger. The manual flux applicator was dropped as not core to the glove. Teammates wrote the requirements, BOMs and CAD for the desoldering braid and the glove mount. Benchtop tests showed the braid could be pulled 10 times without jamming and rewound with medium force, and that soldering stayed comfortable even with double the module weight (550 g to 1,100 g), though Velcro alone was not a lasting way to attach modules.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-08-braid-cad.png`, caption: "Desoldering braid CAD" },
+              { src: `${BASE_URL}/images/thehand-09-braid-benchtop-test.png`, caption: "Desoldering braid benchtop model and test results" },
+              { src: `${BASE_URL}/images/thehand-12-glove-benchtop-test.png`, caption: "Glove benchtop model and test results" },
+            ],
+          },
+        },
+        {
+          subheading: "What I Did",
+          content: {
+            layout: "text-left",
+            textBlocks: [
+              {
+                text: "This was my most hands-on phase. I helped make the decisions for the solder feeder and the solder actuation. I wrote all of the requirements for both modules, each with a verification test: feed 1.0 and 1.2 mm solder in 10 trials, feed at about 0.375 in/s, feed without buckling, keep alignment while the hand moves, and change the solder in under 1 minute. For the button, it had to weigh 5 to 10 g, be reachable by the pinky or ring finger, avoid false triggers and work without a microcontroller. I built the bill of materials for both modules (parts EX-001 to EX-011 and AC-001 to AC-004), which came to $149.37 of the team's $270.43 total. I did all of the CAD for the solder feeder, from placing the N20 motor to the solder spool mount and the bent aluminum base plate.",
+              },
+              {
+                text: "Then a teammate and I went into the shop and built the first 3D-printed benchtop prototype of the feeder, and tested it against my requirements:",
+                bullets: [
+                  "It handled 1.0 and 1.2 mm solder, but the drive wheel needed more grip",
+                  "The solder buckled until black tubing was attached to the guide, so the final design threads the solder through a guide",
+                  "Velcro held it well enough that hand movement did not throw off the solder alignment",
+                  "It fed at 1.21 in/s, more than three times the 0.375 in/s target, because the test used a 45 RPM motor with a 0.5 in wheel; the final BOM uses a 19 RPM N20 motor",
+                ],
+              },
+            ],
+            images: [
+              { src: `${BASE_URL}/images/thehand-13-my-feeder-cad.png`, caption: "My CAD of the solder feeder and base plate" },
+              { src: `${BASE_URL}/images/thehand-14-my-feeder-bom.png`, caption: "My solder feeder bill of materials" },
+              { src: `${BASE_URL}/images/thehand-15-my-feeder-prototype-test.png`, caption: "The 3D-printed benchtop feeder prototype a teammate and I built, with test results" },
+              { src: `${BASE_URL}/images/thehand-16-feeder-prototype-on-hand.png`, caption: "The Phase 3 feeder prototype worn on the hand" },
+            ],
+          },
+        },
+        {
+          heading: "Phase 4a: Refinement",
+          content: {
+            layout: "text-left",
+            text: "Phase 4a cut the module count and fixed the problems the first prototypes exposed: spools that needed tools to change, a separate snipper, and a button that did not fit every hand.",
+          },
+        },
+        {
+          subheading: "What the Team Did",
+          content: {
+            layout: "text-left",
+            text: "The team decided to drop the separate snipper and build a \"tape dispenser\" style cutting edge into the desoldering braid module, with requirements that the braid cut in 3 to 4 passes and never snag on the cutter. Both spools would be held on with a friction cap or a screw cap. The team prototyped a new solder feeder guide and tested whether the aluminum housing would crack when bent: the first 1/16 in plate broke down the center because it was bent too quickly, and the second bend worked when done slower and more controlled. For the button placement study, 14 participants wore the glove, held a pen like a soldering iron and curled their ring and pinky fingers toward the palm, and each spot was marked on the glove.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-17-feeder-guide-prototype.png`, caption: "Solder feeder guide prototype" },
+              { src: `${BASE_URL}/images/thehand-18-metal-bend-test.png`, caption: "Metal housing bend test" },
+            ],
+          },
+        },
+        {
+          subheading: "What I Did",
+          content: {
+            layout: "text-left",
+            text: "My main contribution was redesigning the solder feeder CAD so the solder spool can be removed and replaced quickly. In Phase 3 the spool was held on a 1/4-20 screw and nut, so changing solder took tools. I wrote the spool requirements, accept 1.0 and 1.2 mm solder and change the spool with low effort in under 1 minute, and redesigned the mount around a cap that comes off by hand. I also helped with the button placement analysis. The study showed there was no single comfortable spot for everyone, so the button went on a Velcro patch that each user can move.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-19-button-placement-study.png`, caption: "Button placement study with 14 participants" },
+            ],
+          },
+        },
+        {
+          heading: "Phase 4b: Full-System Build",
+          content: {
+            layout: "text-left",
+            text: "In Phase 4b the modules came together into one working glove with metal housings, a gooseneck guide and tool-free spools.",
+          },
+        },
+        {
+          subheading: "What the Team Did",
+          content: {
+            layout: "text-left",
+            text: "The team switched the solder guide to a gooseneck so each user can bend it to where they hold the iron. The metal housing problem was solved with relief cuts and an aluminum better suited to bending, which gave two accurate bends for the solder feeder and braid housings. The braid cutter was rebuilt with bends that hold the spool in place and a cutting edge on top, so the braid cuts in one slice without the spool unraveling. The final spool cap is tapped, with a long spacer that keeps it seated, so either spool can be changed with only your hands. Next steps for the final build were to get the final gloves, attach the modules with JB-Weld, connect the feeder guide to the extruder, add the adjustable button patch and finalize the runway story.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-20-gooseneck-guide.png`, caption: "Gooseneck solder guide on the glove" },
+              { src: `${BASE_URL}/images/thehand-21-aluminum-housings.png`, caption: "Final bent aluminum housings for the feeder and braid" },
+              { src: `${BASE_URL}/images/thehand-22-braid-cutter.png`, caption: "New braid cutter that cuts in one slice" },
+            ],
+          },
+        },
+        {
+          subheading: "What I Did",
+          content: {
+            layout: "text-left",
+            text: "I worked on assembling the whole system, from the metal housing to how the spools sit on it. I also helped attach the assembly to the glove and made sure the solder would not buckle on its way from the feeder to the tip.",
+            images: [
+              { src: `${BASE_URL}/images/thehand-23-tool-free-spool-cap.png`, caption: "Tool-free spool cap with long spacer" },
+            ],
+          },
+        },
+        {
+          heading: "Phase 5: Final Build and Runway",
+          content: {
+            layout: "text-left",
+            text: "The final phase turned the working glove into a finished piece that could be worn and demonstrated on the runway.",
+          },
+        },
+        {
+          subheading: "What the Team Did",
+          content: {
+            layout: "text-left",
+            text: "The team finished the glove and presented it on the runway at the end of the semester.",
+          },
+        },
+        {
+          subheading: "What I Did",
+          content: {
+            layout: "text-left",
+            text: "I worked on the finishing touches, making sure the whole system ran well: solder feeding smoothly when the button was pressed, spools seated and easy to change, and modules staying attached while the hand moved. I also helped set up for the runway.",
+            todo: "Add photos or video from the runway here.",
+          },
+        },
+        {
+          heading: "Testing Results",
+          content: {
+            layout: "text-left",
+            text: "Each requirement had a verification test; this is what the benchtop and build tests showed.",
+            table: {
+              headers: ["Module", "Requirement", "Result", "Phase"],
+              rows: [
+                ["Solder feeder", "Feed 1.0 and 1.2 mm solder", "Both fed; drive wheel needed more grip", "3"],
+                ["Solder feeder", "Feed without buckling", "Buckled until guide tubing was attached; final design threads solder through a guide", "3"],
+                ["Solder feeder", "Keep alignment while the hand moves", "Held; hand movement did not affect alignment", "3"],
+                ["Solder feeder", "Feed at about 0.375 in/s", "1.21 in/s with a 45 RPM motor and 0.5 in wheel; final BOM uses a 19 RPM motor", "3"],
+                ["Solder and braid spools", "Change spool with low effort in under 1 minute", "Tapped cap with long spacer; changed with only your hands", "4b"],
+                ["Desoldering braid", "Fit 2 mm braid; 10 pulls without jamming", "Passed; braid moves freely in the guide without kinking", "3"],
+                ["Desoldering braid", "Rewind if too much is pulled out", "Medium force: easy to pull back, but does not rewind on its own", "3"],
+                ["Braid cutter", "Cut braid quickly without unraveling the spool", "Cuts in one slice", "4b"],
+                ["Glove", "Comfortable for 30 minutes", "Still comfortable at double weight (1,100 g); Velcro not a lasting attachment", "3"],
+                ["Wire snipper", "Magnet holds 2 N cutter weight; paddle leverage", "Both checks passed by calculation", "3"],
+                ["Metal housing", "Bend aluminum without cracking", "First bend cracked; slower bend, relief cuts and a bend-friendly alloy gave two accurate bends", "4a, 4b"],
+                ["Button", "Reachable by ring or pinky finger", "No single spot fit all 14 participants; button moved to a Velcro patch", "4a"],
+              ],
+            },
+          },
+        },
+        {
+          heading: "Bill of Materials",
+          content: {
+            layout: "text-left",
+            text: "The full project BOM came to $270.43, with parts from Amazon, McMaster-Carr and Harbor Freight plus fasteners already on hand at Olin. I wrote the solder feeder and extruder actuation lines, $149.37 of the total.",
+            table: {
+              headers: ["Module", "Parts", "Cost (USD)", "Written by"],
+              rows: [
+                ["Solder feeder (extruder)", "EX-001 to EX-011: N20 3 V 19 RPM gear motor, 1/8 in aluminum base plate, idler and spool bearings, spacers, 1/4-20 screws and nuts, 3D-printed motor wheel, solder spool", "$121.00", "Me"],
+                ["Desoldering braid", "BR-001 to BR-009: 2 mm braid, aluminum base plate and bracket, aluminum axle, retaining clip, spacers, heat-resistant foam pad, fasteners", "$99.23", "Team"],
+                ["Extruder actuation", "AC-001 to AC-004: momentary push button, 3D-printed button housing, battery holder, AA batteries", "$28.37", "Me"],
+                ["Wire cutter / stripper", "WC/S-001 to WC/S-006: cut-down Harbor Freight 7 in stripper, milled aluminum dovetails and paddle, spring plunger", "$11.84", "Team"],
+                ["Glove", "BP-002: light construction glove with fingers cut off", "$9.99", "Team"],
+                ["Total", "", "$270.43", ""],
+              ],
+            },
+          },
+        },
+        {
+          heading: "What I Learned",
+          content: {
+            layout: "text-left",
+            bullets: [
+              "**Pick the idea everyone is excited about.** A scoring table gave us real reasons for each choice, and it showed that team interest mattered as much as cost or comfort.",
+              "**Split big systems into modules with clear interfaces.** Seven separate modules let each person work in parallel, and let us drop the flux applicator and merge the snipper without redesigning everything else.",
+              "**Put a number on every requirement.** Because each requirement came with a test, the benchtop session was a checklist instead of guesswork.",
+              "**Build a rough prototype early.** Buckling and grip problems never showed up in CAD, but they were obvious the first time we pushed real solder through a 3D-printed part.",
+              "**Design for maintenance, not just assembly.** Solder runs out, so a spool that needs a wrench makes the whole glove annoying to use.",
+              "**Make it adjustable when users differ.** No single button spot fit all 14 participants, so letting each user place it beat picking an average.",
+              "**Leave time for integration.** Getting the glove to work once on the bench was very different from getting it to work every time in front of an audience.",
+            ],
+          },
+          links: [
+            { text: "Phase 2: Concept Development slides (PDF)", url: `${BASE_URL}/images/TheHand-Phase2-ConceptDevelopment.pdf` },
+            { text: "Phase 3: Design Review slides (PDF)", url: `${BASE_URL}/images/TheHand-Phase3-DesignReview.pdf` },
+            { text: "Phase 4a: Tech Review slides (PDF)", url: `${BASE_URL}/images/TheHand-Phase4a-TechReview.pdf` },
+            { text: "Phase 4b: Full-Machine Tech Review slides (PDF)", url: `${BASE_URL}/images/TheHand-Phase4b-TechReview.pdf` },
+            { text: "Bill of Materials (PDF)", url: `${BASE_URL}/images/TheHand-BillOfMaterials.pdf` },
+          ],
+        },
+      ],
+    },
+    {
       id: 1,
       slug: "boxbot",
       title: "BoxBot",
@@ -683,6 +995,96 @@ const portfolioData = {
           links: [
             { text: "Box Bot Website", url: "https://heesunggg.github.io/boxbotwebsite/" },
           ]
+        }
+      ]
+    },
+    {
+      id: 7,
+      slug: "hands-and-machine",
+      title: "Hands and Machine — Woodworking",
+      thumbnailImage: `${BASE_URL}/images/handsmachine-01-stool-cover.jpg`,
+      detailImage: `${BASE_URL}/images/handsmachine-01-stool-cover.jpg`,
+      date: "Fall 2026",
+      shortDesc: "A woodworking class combining hand tools with shop machinery.",
+      tags: ["Woodworking", "Wood Lathe", "Table Saw", "Miter Saw", "Drill Press", "Bandsaw", "Belt Sander", "Joinery", "Hand Carving"],
+      sections: [
+        {
+          heading: "Summary",
+          content: {
+            text: "During the Fall 2026 semester, I took Hands and Machine, a woodworking class that combined hand tools with shop machinery. I started with projects shaped by hand and worked up to furniture-style pieces made with the full shop. Every project began with a sketch and a cut stock list. Then I rough cut, milled, shaped, joined, sanded and oiled each piece.",
+            layout: "text-left",
+          },
+        },
+        {
+          heading: "What I Made",
+          content: {
+            layout: "text-left",
+            bullets: [
+              "Hand-carved spoon: shaped from a single piece of wood using hand tools",
+              "Bandsaw box: cut out of one solid block on the bandsaw",
+              "Wooden box: built from boards I milled and cut to size",
+              "Marking knife: a knife made for use in the shop",
+              "Three Legs and a Platform: a poplar stool with an edge-glued 11\" × 11\" top, legs joined to the top with round tenons, and stretchers I turned on the lathe in my own designs",
+              "Paper Towel Holder: an 8\" × 8\" × 11\" black walnut holder with a free-form base cut on the bandsaw and a turned post glued into a drilled mortise",
+            ],
+            images: [
+              { src: `${BASE_URL}/images/handsmachine-02-papertowel-holder.jpg`, caption: "The finished Paper Towel Holder" },
+              { src: `${BASE_URL}/images/handsmachine-03-papertowel-post.jpg`, caption: "The turned walnut post and free-form base" },
+            ],
+          },
+        },
+        {
+          heading: "What I Learned",
+          content: {
+            layout: "text-left",
+            bullets: [
+              "Wood lathe: turning legs, stretchers and posts with my own profiles, and sizing round tenons to fit drilled holes",
+              "Jointer and planer: flattening a face, squaring an edge, and planing boards to a set thickness",
+              "Table saw and miter saw: ripping boards to width and cutting them accurately to length",
+              "Drill press: boring mortises so joints sit straight and tight",
+              "Bandsaw: cutting curved shapes by following a template taped to the wood",
+              "Belt sander: smoothing curves and edges before finishing",
+              "Hand carving: shaping wood by hand and working with the grain",
+              "Joinery and glue-ups: edge-gluing boards into wider panels and making mortise-and-tenon joints",
+              "Finishing: sanding off dried glue and wiping on oil to bring out the grain",
+              "Planning: drawing sketches with dimensions and writing cut stock lists with board-foot estimates",
+              "Shop safety: setting up and running each machine safely",
+            ],
+          },
+          links: [
+            { text: "Process Poster: Paper Towel Holder", url: `${BASE_URL}/images/handsmachine-04-papertowel-poster.jpg` },
+            { text: "Process Poster: Three Legs and a Platform", url: `${BASE_URL}/images/handsmachine-05-stool-poster.jpg` },
+          ],
+        },
+      ],
+    },
+    {
+      id: 5,
+      slug: "mastering-manufacturing",
+      title: "Mastering Manufacturing",
+      thumbnailImage: `${BASE_URL}/images/masteringmanufacturingcoverreal2.png`,
+      detailImage: `${BASE_URL}/images/masteringmanufacturingcoverreal2.png`,
+      date: "Fall 2025",
+      shortDesc: "Learning the basics of the machine shop: the mill, the lathe, horizontal bandsaw, and the CNC mill",
+      tags: ["CAD", "Fusion 360", "Design for Manufacturing", "Manual Mill", "Manual Lathe", "Horizontal Bandsaw", "CNC Mill", "Computer Aided Manufacturing"],
+      sections: [
+        {
+          heading: "Project Overview",
+          content: {
+            textBlocks: [
+              {
+                text: "I always felt weak on manufacturing compared to my CAD skills. This semester, I made it my goal to be in the machine shop at least once every week, fabricating things I thought was cool. To get used to the machine shop, I used the manual mill to face and drill through different parts for Baja. I used the manual lathe to face through the rear output shaft for Baja.",
+              },
+              {
+                text: "My first project was the Aluminum Cross-shaped figure. Using Fusion 360, I CAMmed the figure. After facing the cross to be a 1 in by 1 in by 1 in cube, we used the CAM and the CNC mill to create the finish you see in the image.",
+              },
+              {
+                text: "My second project was a brass dice. Using Fusion 360, I designed a dice that has the standard hole patterns, but lines connecting some of the holes together. Some of the challenges were to make sure we designed it so it can be manufacturable. After the CAM in the picture below, we faced the brass stock and CNC milled the cube.",
+              },
+            ],
+            layout: "text-left",
+            image: `${BASE_URL}/images/CAMsetup.png`,
+          },
         }
       ]
     },
@@ -767,39 +1169,6 @@ const portfolioData = {
           links: [
             { text: "Click here for the games Github page!", url: "https://bookish-adventure-nrv5e9e.pages.github.io/" },
           ]
-        }
-      ]
-    },
-    {
-      id: 5,
-      slug: "mastering-manufacturing",
-      title: "Mastering Manufacturing",
-      thumbnailImage: `${BASE_URL}/images/masteringmanufacturingcoverreal2.png`,
-      detailImage: `${BASE_URL}/images/masteringmanufacturingcoverreal2.png`,
-      date: "Fall 2025",
-      shortDesc: "Learning the basics of the machine shop: the mill, the lathe, horizontal bandsaw, and the CNC mill",
-      tags: ["CAD", "Fusion 360", "Design for Manufacturing", "Manual Mill", "Manual Lathe", "Horizontal Bandsaw", "CNC Mill", "Computer Aided Manufacturing"],
-      sections: [
-        {
-          heading: "Project Overview",
-          content: {
-            textBlocks: [
-              {
-                text: "I always felt weak on manufacturing compared to my CAD skills. This semester, I made it my goal to be in the machine shop at least once every week, fabricating things I thought was cool. To get used to the machine shop, I used the manual mill to face and drill through different parts for Baja. I used the manual lathe to face through the rear output shaft for Baja.",
-              },
-              {
-                text: "My first project was the Aluminum Cross-shaped figure. Using Fusion 360, I CAMmed the figure. After facing the cross to be a 1 in by 1 in by 1 in cube, we used the CAM and the CNC mill to create the finish you see in the image.",
-              },
-              {
-                text: "My second project was a brass dice. Using Fusion 360, I designed a dice that has the standard hole patterns, but lines connecting some of the holes together. Some of the challenges were to make sure we designed it so it can be manufacturable. After the CAM in the picture below, we faced the brass stock and CNC milled the cube.",
-              },
-              {
-                text: "This experience taught me how to CAM and manufacture, and in the Spring 2026 semester, you can expect more manufacturing projects, such as a turner's cube and a brass pen.",
-              },
-            ],
-            layout: "text-left",
-            image: `${BASE_URL}/images/CAMsetup.png`,
-          },
         }
       ]
     },

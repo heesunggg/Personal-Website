@@ -26,12 +26,16 @@ const DetailPage = ({ item, onBack }) => {
       <div className="max-w-5xl mx-auto px-6 py-12">
         <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm mt-16">
           {/* Hero image */}
-          <div className="aspect-video w-full bg-gray-100 relative">
-            <img
-              src={item.detailImage || item.image || item.thumbnailImage}
-              alt={item.title}
-              className="w-full h-full object-cover"
-            />
+          <div className="aspect-video w-full bg-gray-100 relative flex items-center justify-center">
+            {item.detailImage || item.image || item.thumbnailImage ? (
+              <img
+                src={item.detailImage || item.image || item.thumbnailImage}
+                alt={item.title}
+                className="w-full h-full object-cover"
+              />
+            ) : (
+              <span className="text-gray-400 text-lg font-medium">{item.title}</span>
+            )}
           </div>
 
           <div className="p-10">

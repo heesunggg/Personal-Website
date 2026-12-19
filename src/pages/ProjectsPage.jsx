@@ -17,7 +17,7 @@ const ProjectsPage = ({ openDetail }) => {
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {projects.map((proj) => (
-            <ImageCard key={proj.id} item={proj} onClick={() => openDetail(proj, "project")} />
+            <ImageCard key={proj.id} item={proj} onClick={() => openDetail(proj, "projects")} />
           ))}
         </div>
 

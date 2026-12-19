@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import NavBar from "./components/NavBar";
 import HomePage from "./pages/HomePage";
 import ExperiencePage from "./pages/ExperiencePage";
+import ResearchPage from "./pages/ResearchPage";
+import ProjectTeamsPage from "./pages/ProjectTeamsPage";
 import ProjectsPage from "./pages/ProjectsPage";
 import AboutPage from "./pages/AboutPage";
 import DetailPage from "./pages/DetailPage";
@@ -12,18 +14,26 @@ import portfolioData from "./data/portfolioData";
  *
  * Routes (all under the URL hash so GitHub Pages needs no config):
  *   #/                       -> home
- *   #/experience             -> experience list
- *   #/projects               -> projects list
- *   #/about                  -> about
- *   #/experience/:key        -> experience detail  (key = item.slug or item.id)
- *   #/projects/:key          -> project detail
+ *   #/experience              -> experience list
+ *   #/research                -> research list
+ *   #/project-teams           -> project team list
+ *   #/projects                -> projects list
+ *   #/about                   -> about
+ *   #/<section>/:key           -> detail page  (key = item.slug or item.id)
  *
  * Every in-app navigation pushes a real history entry, so the browser
  * Back/Forward buttons and trackpad back-swipe move within the site
  * instead of leaving it, and any view can be shared or reloaded.
  */
 
-const TOP_LEVEL = ["experience", "projects", "about"];
+const LIST_PAGES = {
+  experience: () => portfolioData.experiences,
+  research: () => portfolioData.research,
+  "project-teams": () => portfolioData.projectTeams,
+  projects: () => portfolioData.projects,
+};
+
+const TOP_LEVEL = [...Object.keys(LIST_PAGES), "about"];
 
 const findItem = (list, key) =>
   list.find((it) => String(it.slug || it.id) === key);
@@ -39,11 +49,9 @@ const parseHash = () => {
   const page = TOP_LEVEL.includes(seg0) ? seg0 : "home";
 
   let detail = null;
-  if (seg1 && (seg0 === "experience" || seg0 === "projects")) {
-    const list =
-      seg0 === "experience" ? portfolioData.experiences : portfolioData.projects;
-    const item = findItem(list, seg1);
-    if (item) detail = { item, type: seg0 === "experience" ? "experience" : "project" };
+  if (seg1 && LIST_PAGES[seg0]) {
+    const item = findItem(LIST_PAGES[seg0](), seg1);
+    if (item) detail = { item, type: seg0 };
   }
   return { page, detail };
 };
@@ -80,8 +88,7 @@ const App = () => {
   const navigate = (target) => go(target === "home" ? "#/" : `#/${target}`);
 
   const openDetail = (item, type) => {
-    const base = type === "experience" ? "experience" : "projects";
-    go(`#/${base}/${item.slug || item.id}`);
+    go(`#/${type}/${item.slug || item.id}`);
   };
 
   // In-page Back button: mirror the browser Back when we have somewhere to
@@ -106,6 +113,8 @@ const App = () => {
         <HomePage navigate={navigate} openDetail={openDetail} />
       )}
       {route.page === "experience" && <ExperiencePage openDetail={openDetail} />}
+      {route.page === "research" && <ResearchPage openDetail={openDetail} />}
+      {route.page === "project-teams" && <ProjectTeamsPage openDetail={openDetail} />}
       {route.page === "projects" && <ProjectsPage openDetail={openDetail} />}
       {route.page === "about" && <AboutPage />}
     </div>

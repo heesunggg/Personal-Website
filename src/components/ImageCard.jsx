@@ -5,6 +5,7 @@ const ImageCard = ({ item, onClick }) => {
 
   // Optional per-item zoom for thumbnails whose subject floats in whitespace.
   const baseScale = item.thumbnailScale || 1;
+  const imageSrc = item.thumbnailImage || item.image;
 
   return (
     <div
@@ -13,16 +14,22 @@ const ImageCard = ({ item, onClick }) => {
       onMouseLeave={() => setIsHovered(false)}
       className="relative overflow-hidden rounded-lg cursor-pointer aspect-square"
     >
-      <img
-        src={item.thumbnailImage || item.image}
-        alt={item.title}
-        className="w-full h-full object-cover"
-        style={{
-          transform: `scale(${isHovered ? baseScale * 1.05 : baseScale})`,
-          transformOrigin: item.thumbnailPosition || 'center',
-          transition: 'transform 0.3s ease',
-        }}
-      />
+      {imageSrc ? (
+        <img
+          src={imageSrc}
+          alt={item.title}
+          className="w-full h-full object-cover"
+          style={{
+            transform: `scale(${isHovered ? baseScale * 1.05 : baseScale})`,
+            transformOrigin: item.thumbnailPosition || 'center',
+            transition: 'transform 0.3s ease',
+          }}
+        />
+      ) : (
+        <div className="w-full h-full bg-gray-100 flex items-center justify-center p-4">
+          <span className="text-gray-400 text-sm font-medium text-center">{item.title}</span>
+        </div>
+      )}
       <div
         className="absolute inset-0 flex flex-col justify-center items-center p-6 text-center"
         style={{

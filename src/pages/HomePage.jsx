@@ -13,7 +13,7 @@ const SectionHeading = ({ children }) => (
 );
 
 const HomePage = ({ navigate, openDetail }) => {
-  const { name, title, bio, email, linkedin, github, resume, profileImage, experiences, projects } =
+  const { name, title, bio, email, linkedin, github, resume, profileImage, experiences, research, projectTeams, projects } =
     portfolioData;
 
   return (
@@ -84,12 +84,30 @@ const HomePage = ({ navigate, openDetail }) => {
           </div>
         </div>
 
+        {/* Project Teams */}
+        <div className="mb-20">
+          <SectionHeading>Project Teams</SectionHeading>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            {projectTeams.map((item) => (
+              <ImageCard key={item.id} item={item} onClick={() => openDetail(item, "project-teams")} />
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <button
+              onClick={() => navigate("project-teams")}
+              className="text-sm text-gray-500 hover:text-gray-900 underline underline-offset-4 transition-colors"
+            >
+              View all project teams →
+            </button>
+          </div>
+        </div>
+
         {/* Projects */}
-        <div>
+        <div className="mb-20">
           <SectionHeading>Projects</SectionHeading>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
             {projects.map((proj) => (
-              <ImageCard key={proj.id} item={proj} onClick={() => openDetail(proj, "project")} />
+              <ImageCard key={proj.id} item={proj} onClick={() => openDetail(proj, "projects")} />
             ))}
           </div>
           <div className="text-center mt-8">
@@ -98,6 +116,24 @@ const HomePage = ({ navigate, openDetail }) => {
               className="text-sm text-gray-500 hover:text-gray-900 underline underline-offset-4 transition-colors"
             >
               View all projects →
+            </button>
+          </div>
+        </div>
+
+        {/* Research */}
+        <div>
+          <SectionHeading>Research</SectionHeading>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            {research.map((item) => (
+              <ImageCard key={item.id} item={item} onClick={() => openDetail(item, "research")} />
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <button
+              onClick={() => navigate("research")}
+              className="text-sm text-gray-500 hover:text-gray-900 underline underline-offset-4 transition-colors"
+            >
+              View all research →
             </button>
           </div>
         </div>

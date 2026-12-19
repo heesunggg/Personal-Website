@@ -3,7 +3,9 @@ const NavBar = ({ currentPage, navigate }) => {
   const links = [
     { label: "Home", page: "home" },
     { label: "Experience", page: "experience" },
+    { label: "Project Teams", page: "project-teams" },
     { label: "Projects", page: "projects" },
+    { label: "Research", page: "research" },
     { label: "About", page: "about" },
   ];
 
